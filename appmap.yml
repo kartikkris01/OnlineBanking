@@ -1,0 +1,5 @@
+language: "java"
+name: "OnlineBanking"
+appmap_dir: "tmp/appmap"
+packages:
+- path: "com.beko.DemoBank_v1"
